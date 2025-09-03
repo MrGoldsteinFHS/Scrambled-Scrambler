@@ -14,11 +14,11 @@ public class Scrambler {
         int index = 0;
         String newWord = "";
         while(index < word.length()) {
-            if(word.charAt(index)=='A' && word.charAt(index+1) != 'A'){
-                newWord += word.charAt(index+1) + 'A';
+            if(index +1 < word.length() && word.charAt(index)=='A' && word.charAt(index+1) != 'A'){
+                newWord += word.substring(index+1, index+2) + "A";
                 index += 2;
             }else {
-                newWord += word.charAt(index);
+                newWord += word.substring(index, index+1);
                 index+=1;
             }
         }
