@@ -11,6 +11,8 @@ public class Scrambler {
     public static String scrambleWord(String word) {
         int index = 0;
         String newWord = "";
+        while(index < word.length()) {
 
+        }
     }
 }
