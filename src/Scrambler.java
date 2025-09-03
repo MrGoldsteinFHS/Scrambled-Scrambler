@@ -36,9 +36,9 @@ public class Scrambler {
      *    before the method was called
      */
     public static void scrambleOrRemove(List<String> wordList) {
-        for(int i = wordList.size()-1; i >= 0; i++) {
-            if(wordList.get(i).equals(scrambleWord(wordList.get(i))))
-                wordList.remove(i);
+        for(String word: wordList) {
+            if(word.equals(scrambleWord(word)))
+                wordList.remove(word);
         }
     }
 
