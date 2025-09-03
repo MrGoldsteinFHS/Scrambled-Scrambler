@@ -12,7 +12,10 @@ public class Scrambler {
         int index = 0;
         String newWord = "";
         while(index < word.length()) {
-            if(word.charAt(index)=='A' && word.charAt(index+1) != 'A')
+            if(word.charAt(index)=='A' && word.charAt(index+1) != 'A'){
+                newWord += word.charAt(index+1) + 'A';
+                index += 2;
+            }
         }
     }
 }
