@@ -36,11 +36,10 @@ public class Scrambler {
      *    before the method was called
      */
     public static void scrambleOrRemove(List<String> wordList) {
-        for(int i = wordList.size()-1; i >=0; i--) {
+        for(int i = 0; i <wordList.size(); i++) {
             String word = wordList.get(i);
             if(word.equals(scrambleWord(word))) {
                 wordList.remove(i);
-                i--;
             }
         }
     }
