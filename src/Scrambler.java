@@ -40,6 +40,7 @@ public class Scrambler {
             String word = wordList.get(i);
             if(word.equals(scrambleWord(word))) {
                 wordList.remove(i);
+                i--;
             }
         }
     }
