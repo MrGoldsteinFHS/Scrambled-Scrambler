@@ -11,9 +11,10 @@ public class Scrambler {
      *  _ letters were swapped at most once
      */
     public static String scrambleWord(String word) {
-        int index = 0;
-        String newWord = "";
+
         while(index < word.length()) {
+            int index = 0;
+            String newWord = "";
             if(index +1 < word.length() && word.charAt(index)=='A' && word.charAt(index+1) != 'A'){
                 newWord += word.substring(index+1, index+2) + "A";
                 index += 2;
