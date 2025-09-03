@@ -20,5 +20,6 @@ public class Scrambler {
                 index+=1;
             }
         }
+        return newWord;
     }
 }
