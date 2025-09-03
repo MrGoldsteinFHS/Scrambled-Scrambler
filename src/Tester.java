@@ -1,3 +1,5 @@
+import java.util.ArrayList;
+
 public class Tester {
     public static void main(String[] args) {
         System.out.println("TAN -> "+ Scrambler.scrambleWord("TAN")); //TNA
@@ -7,6 +9,17 @@ public class Tester {
         System.out.println("EGGS -> "+ Scrambler.scrambleWord("EGGS")); //EGGS
         System.out.println("A -> "+ Scrambler.scrambleWord("A")); //A
         System.out.println("  -> " + Scrambler.scrambleWord("")); //
+
+
+        ArrayList<String> words = new ArrayList<String>();
+        words.add("TAN");
+        words.add("ABRACADABRA");
+        words.add("WHOA");
+        words.add("AARDVARK");
+        words.add("EGGS");
+        words.add("A");
+        words.add("");
+
 
     }
 }
