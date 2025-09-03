@@ -1,3 +1,5 @@
+import java.util.List;
+
 public class Scrambler {
     /** Scrambles a given word.
      * @param word the word to be scrambled
@@ -22,4 +24,20 @@ public class Scrambler {
         }
         return newWord;
     }
+
+    /** Modifies wordList by replacing each word with its scrambled
+     * version, removing any words that are unchainged as a result of scrambling.
+     * @param wordList the list of words
+     * Precondition: wordList contains only non-null objects
+     * Postcondition:
+     *  - all words unchanged by scrambling have been removed from wordList
+     *  - each of the remaining words have been replaced by its scrambled version
+     *  - the relative ordering of the entries in wordList is the same as it was
+     *    before the method was called
+     */
+    public static void scrambleOrRemove(List<String> wordList) {
+
+    }
+
+
 }
