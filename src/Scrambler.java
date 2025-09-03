@@ -9,6 +9,8 @@ public class Scrambler {
      *  _ letters were swapped at most once
      */
     public static String scrambleWord(String word) {
+        int index = 0;
+        String newWord = "";
 
     }
 }
