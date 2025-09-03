@@ -20,6 +20,8 @@ public class Tester {
         words.add("A");
         words.add("");
 
-
+        System.out.println(words);
+        Scrambler.scrambleOrRemove(words);
+        System.out.println(words);
     }
 }
