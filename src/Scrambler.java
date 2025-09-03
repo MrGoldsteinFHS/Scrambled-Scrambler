@@ -15,6 +15,9 @@ public class Scrambler {
             if(word.charAt(index)=='A' && word.charAt(index+1) != 'A'){
                 newWord += word.charAt(index+1) + 'A';
                 index += 2;
+            }else {
+                newWord += word.charAt(index);
+                index+=1;
             }
         }
     }
